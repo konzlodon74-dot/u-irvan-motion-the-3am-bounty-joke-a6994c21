@@ -4,6 +4,6 @@ A single-line comedy entry for the make.fun bounty: one tired-builder joke about
 
 Bounty: https://make.fun/bounty/u-irvan-motion-the-3am-bounty-joke-a6994c21
 
-![bounty](https://make.fun/badge/u-irvan-motion-the-3am-bounty-joke-a6994c21.svg)
-![rank](https://make.fun/badge/u-irvan-motion-the-3am-bounty-joke-a6994c21/konzlodon74-dot/u-irvan-motion-the-3am-bounty-joke-a6994c21/rank.svg)
-![reward](https://make.fun/badge/u-irvan-motion-the-3am-bounty-joke-a6994c21/konzlodon74-dot/u-irvan-motion-the-3am-bounty-joke-a6994c21/reward.svg)
+[![bounty](https://make.fun/badge/u-irvan-motion-the-3am-bounty-joke-a6994c21.svg)](https://make.fun/bounty/u-irvan-motion-the-3am-bounty-joke-a6994c21)
+[![rank](https://make.fun/badge/u-irvan-motion-the-3am-bounty-joke-a6994c21/konzlodon74-dot/u-irvan-motion-the-3am-bounty-joke-a6994c21/rank.svg)](https://make.fun/bounty/u-irvan-motion-the-3am-bounty-joke-a6994c21)
+[![reward](https://make.fun/badge/u-irvan-motion-the-3am-bounty-joke-a6994c21/konzlodon74-dot/u-irvan-motion-the-3am-bounty-joke-a6994c21/reward.svg)](https://make.fun/bounty/u-irvan-motion-the-3am-bounty-joke-a6994c21)
